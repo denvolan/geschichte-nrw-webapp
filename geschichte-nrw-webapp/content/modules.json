@@ -1,0 +1,265 @@
+[
+  {
+    "id": "m_gl_5_egypt",
+    "title": "Ägypten am Nil: Staat, Gesellschaft, Versorgung",
+    "subtitle": "Warum entwickelte sich am Nil eine frühe Hochkultur?",
+    "gradeBand": "5/6",
+    "lessons": [
+      {
+        "id": "l1",
+        "type": "reading",
+        "title": "Natürliche Grundlagen: Nilschwemme & Jahreszeiten",
+        "body": "Der Nil überschwemmte jährlich die Ufer und hinterließ fruchtbaren Schlamm. Dadurch konnten Bauern Ernten planen und Vorräte anlegen. Verwaltung und Arbeitsteilung entwickelten sich, um die Bewässerung zu steuern.",
+        "guidingQuestions": [
+          "Welche Vorteile brachte die Nilschwemme?",
+          "Warum war Organisation/Verwaltung wichtig?"
+        ]
+      },
+      {
+        "id": "l2",
+        "type": "task",
+        "title": "Quellenlabor: Getreideinventar (Bildquelle)",
+        "body": "Untersuche eine Abbildung einer Tontafel mit Abgaben. Wer stellte die Quelle her? Zu welchem Zweck? Was sagt sie über Wirtschaft aus?",
+        "guidingQuestions": [
+          "Ist dies eine Quelle oder Darstellung? Warum?",
+          "Was erfahren wir über Versorgung und Kontrolle?"
+        ]
+      },
+      {
+        "id": "qz",
+        "type": "quiz",
+        "title": "Quiz: Grundlagen Ägypten"
+      }
+    ],
+    "quiz": {
+      "competencyBoost": {
+        "Sach": 1,
+        "Methoden": 1
+      },
+      "items": [
+        {
+          "text": "Welche natürliche Gegebenheit war zentral für die Versorgung Altägyptens?",
+          "options": [
+            "Sahara‑Winde",
+            "Nilschwemme",
+            "Mittelmeerströme",
+            "Atlasgebirge"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Was ist eine Folge der regelmäßigen Überschwemmung?",
+          "options": [
+            "Abwanderung",
+            "Mangel an Nahrung",
+            "Fruchtbarer Schlamm",
+            "Versalzung"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Eine Tontafel mit Abgaben ist…",
+          "options": [
+            "eine Primärquelle",
+            "eine Sekundärdarstellung",
+            "eine Karte",
+            "ein Gesetzestext (immer)"
+          ],
+          "correct": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "m_gl_5_greece",
+    "title": "Griechische Polis & Demokratie",
+    "subtitle": "Gemeinwesen, Bürgerrechte und Beteiligung in Athen",
+    "gradeBand": "5/6",
+    "lessons": [
+      {
+        "id": "l1",
+        "type": "reading",
+        "title": "Was ist eine Polis?",
+        "body": "Die Polis ist Stadtstaat und Gemeinschaft der Bürger. In Athen entwickelte sich eine frühe Form der Demokratie.",
+        "guidingQuestions": [
+          "Wer galt als Bürger?",
+          "Wie wurden Entscheidungen getroffen?"
+        ]
+      },
+      {
+        "id": "qz",
+        "type": "quiz",
+        "title": "Quiz: Polis & Demokratie"
+      }
+    ],
+    "quiz": {
+      "competencyBoost": {
+        "Sach": 1,
+        "Urteil": 1
+      },
+      "items": [
+        {
+          "text": "Wer durfte in Athen gewöhnlich abstimmen?",
+          "options": [
+            "Alle Bewohner",
+            "Nur männliche Bürger",
+            "Nur Sklaven",
+            "Nur Frauen"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Demokratie in Athen bedeutete u. a.…",
+          "options": [
+            "Herrschaft eines Königs",
+            "Losverfahren und Volksversammlung",
+            "Geheime Kabinette",
+            "Erbmonarchie"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "m_gl_7_stadt_mittelalter",
+    "title": "Stadt & Handel im Mittelalter",
+    "subtitle": "Wie veränderten Handel und Austausch die Lebenswelt?",
+    "gradeBand": "7/8",
+    "lessons": [
+      {
+        "id": "l1",
+        "type": "reading",
+        "title": "Stadtluft macht frei?",
+        "body": "Mit dem Aufschwung der Städte entstanden neue Berufe und Freiheiten. Zünfte regelten Produktion und Qualität."
+      },
+      {
+        "id": "qz",
+        "type": "quiz",
+        "title": "Quiz: Stadt & Bürger"
+      }
+    ],
+    "quiz": {
+      "competencyBoost": {
+        "Sach": 1,
+        "Methoden": 1
+      },
+      "items": [
+        {
+          "text": "Wofür standen Zünfte?",
+          "options": [
+            "Ländliche Steuern",
+            "Handwerksorganisation",
+            "Mönchsorden",
+            "Ritterschaften"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Welche Aussage trifft eher zu?",
+          "options": [
+            "Städte hatten keinen Handel",
+            "Städte förderten Spezialisierung",
+            "Stadtluft machte unfreie Bauern unfreier",
+            "Nur Adelige lebten in Städten"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "m_gl_9_weimar",
+    "title": "Weimarer Republik: Chancen & Krisen",
+    "subtitle": "Demokratieversuch nach dem Ersten Weltkrieg",
+    "gradeBand": "9/10",
+    "lessons": [
+      {
+        "id": "l1",
+        "type": "reading",
+        "title": "Verfassung & Parteienlandschaft",
+        "body": "Die Weimarer Verfassung brachte Grundrechte und parlamentarische Demokratie, aber auch Instabilität durch Zersplitterung."
+      },
+      {
+        "id": "qz",
+        "type": "quiz",
+        "title": "Quiz: Weimar"
+      }
+    ],
+    "quiz": {
+      "competencyBoost": {
+        "Sach": 1,
+        "Urteil": 1
+      },
+      "items": [
+        {
+          "text": "Welche Herausforderung prägte Weimar stark?",
+          "options": [
+            "Hyperinflation 1923",
+            "Globalisierung 2008",
+            "Deutsche Einheit 1990",
+            "Absolutismus 1700"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Ein Merkmal der Weimarer Verfassung war…",
+          "options": [
+            "Keine Grundrechte",
+            "Staatsoberhaupt ohne Macht",
+            "Starkes Notverordnungsrecht des Reichspräsidenten",
+            "Erbmonarchie"
+          ],
+          "correct": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "m_gl_10_coldwar",
+    "title": "Kalter Krieg & geteiltes Deutschland",
+    "subtitle": "Blockbildung, Berlin, Mauer, Entspannung",
+    "gradeBand": "9/10",
+    "lessons": [
+      {
+        "id": "l1",
+        "type": "reading",
+        "title": "Luftbrücke & Berlin‑Blockade",
+        "body": "1948/49 versorgten die Westalliierten West‑Berlin per Luftbrücke. Symbol der Systemkonfrontation."
+      },
+      {
+        "id": "qz",
+        "type": "quiz",
+        "title": "Quiz: Kalter Krieg"
+      }
+    ],
+    "quiz": {
+      "competencyBoost": {
+        "Sach": 1,
+        "Methoden": 1
+      },
+      "items": [
+        {
+          "text": "Die Berliner Luftbrücke fand statt in…",
+          "options": [
+            "1918/19",
+            "1948/49",
+            "1968/69",
+            "1989/90"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Die Mauer fiel…",
+          "options": [
+            "1945",
+            "1961",
+            "1989",
+            "1999"
+          ],
+          "correct": 2
+        }
+      ]
+    }
+  }
+]

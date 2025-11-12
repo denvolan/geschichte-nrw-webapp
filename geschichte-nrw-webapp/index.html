@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Geschichte NRW – Sek I (Hauptschule) Lern-App</title>
+  <meta name="description" content="Lern-App Geschichte (Sek I, Hauptschule NRW, Klassen 5–10) – nur HTML, CSS & JS – mit Fortschritt"></meta>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Geschichte NRW – Sek I (Hauptschule)</h1>
+    <nav aria-label="Hauptnavigation">
+      <button id="nav-home" class="nav-btn" data-route="home">Start</button>
+      <button id="nav-learn" class="nav-btn" data-route="lernpfade">Lernpfade</button>
+      <button id="nav-progress" class="nav-btn" data-route="fortschritt">Fortschritt</button>
+      <button id="nav-info" class="nav-btn" data-route="info">Info</button>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <noscript>
+      <p class="warn">Diese App benötigt JavaScript. Bitte aktiviere JavaScript in deinem Browser.</p>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <small>© 2025 Lern‑Demo. Inhalte orientieren sich am Lehrplannavigator NRW (Hauptschule, Gesellschaftslehre). Diese App ist ein Beispiel ohne Anspruch auf Vollständigkeit.</small>
+  </footer>
+
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <h2 id="modal-title">Ergebnis</h2>
+      <div id="modal-body"></div>
+      <button id="modal-close" class="btn">Schließen</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
